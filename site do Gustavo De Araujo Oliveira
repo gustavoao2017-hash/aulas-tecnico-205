@@ -1,0 +1,102 @@
+<html>
+    <head>
+        <title>
+            Gustavo De Araujo Oliveira
+        </title>
+    </head>
+    <body>
+        <h1>Gustavo De Araujo Oliveira</h1>
+        <h2>Gustavo De Araujo Oliveira</h2>
+        <h3>Gustavo De Araujo Oliveira</h3>
+        <h4>Gustavo De Araujo Oliveira</h4>
+        <h5>Gustavo De Araujo Oliveira</h5>
+        <h6>Gustavo De Araujo Oliveira</h6>
+        <hr>
+        <ul>
+            <li>
+                RUBIA
+            </li>
+            <li>
+                Alex
+            </li>
+            <li>
+                Thiago
+            </li>
+            <li>
+                Misael Costa
+            </li>
+            <li>
+                Caio Araujo
+            </li>
+        </ul>
+        <hr>
+        <ol>
+            <li>
+                Oclenis
+            </li>
+            <li>
+                Coringa
+            </li>
+            <li>
+                Yuri22
+            </li>
+            <li>
+                Dona
+            </li>
+            <li>
+                Caiox
+            </li>
+        </ol>
+        <hr> 
+        <table>
+            <tr>
+                <th>
+                 Nome
+                </th>
+                <th>
+                 idade
+                </th>
+                <th>
+                 cidade
+                </th>
+            </tr>
+            <hr>
+             <tr>
+                <td>
+                 Gustavo
+                </td>
+                <td>
+                 15
+                </td>   
+                <td>
+                 Sao Jose Dos Campos
+                </td>
+            </tr>
+            <br>
+            <tr>
+                <td>
+                 Vinicios
+                </td>
+                <td>
+                 16
+                </td>   
+                <td>
+                 Floreanopolis
+                </td>
+            </tr>
+            <br>
+            <tr>
+                <td>
+                 Michael
+                </td>
+                <td>
+                 15
+                </td>   
+                <td>
+                 Floreanopolis
+                </td>
+            </tr>
+        </table>
+        <hr>
+    </body>
+</html>
